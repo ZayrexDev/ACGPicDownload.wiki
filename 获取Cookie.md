@@ -10,7 +10,6 @@
 6. 在 `cookie` 的内容上点击右键->复制值
 7. 将复制的值粘贴到程序里即可
 
-<https://user-images.githubusercontent.com/105541501/204727741-7e078994-d677-4762-b61e-9ab1145beac9.mp4>
 ![zxzxy的食用说明（小）](https://user-images.githubusercontent.com/105541501/204729118-a27acdfd-d40e-48a7-82fa-ac36251b5d42.gif)
 
 
