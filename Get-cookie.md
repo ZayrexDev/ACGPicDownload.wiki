@@ -23,7 +23,9 @@ In order to know what pixiv recommends to you, we need to use cookie to login to
 7. Paste it in the program
 
 ====================================
+
 (and There's also a GIF here)
+
 ![zxzxy的食用说明（小）](https://user-images.githubusercontent.com/105541501/204731513-01b74141-4c43-4df4-a887-d896320ea83b.gif)
 
 
