@@ -11,6 +11,8 @@
 7. 将复制的值粘贴到程序里即可
 
 <https://user-images.githubusercontent.com/105541501/204727741-7e078994-d677-4762-b61e-9ab1145beac9.mp4>
+![zxzxy的食用说明（小）](https://user-images.githubusercontent.com/105541501/204729118-a27acdfd-d40e-48a7-82fa-ac36251b5d42.gif)
+
 
 ## 注意
 你可以使用`保存Cookie`按钮来将Cookie保存到本地，但这可能会使你的账号面临一定的风险。我们使用Cookie来登录你的账号并且获取P站推荐给你的作品，但这也意味着别人也可以用它来登录你的账号。所以请在保存前三思 ヾ(•ω•`)o
