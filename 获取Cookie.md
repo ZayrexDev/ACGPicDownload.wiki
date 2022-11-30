@@ -12,7 +12,7 @@
 8. 将复制的值粘贴到程序里即可
 
 
-https://user-images.githubusercontent.com/105541501/204727741-7e078994-d677-4762-b61e-9ab1145beac9.mp4
+![image]https://user-images.githubusercontent.com/105541501/204727741-7e078994-d677-4762-b61e-9ab1145beac9.mp4
 
 
 
