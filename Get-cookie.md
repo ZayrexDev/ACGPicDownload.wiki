@@ -26,8 +26,7 @@ In order to know what pixiv recommends to you, we need to use cookie to login to
 
 (and There's also a GIF here)
 
-![zxzxy的食用说明（小）](https://user-images.githubusercontent.com/105541501/204731513-01b74141-4c43-4df4-a887-d896320ea83b.gif)
-
+![zxzxy的食用说明](https://user-images.githubusercontent.com/105541501/204737123-fa3c083d-baee-4cc8-9494-c4ccd7d29c50.gif)
 
 ## Attention
 You can use `Save Cookie` button to save the cookie on your computer, but this may put your account under risk. We use your cookie to login your account to get what the pixiv recommends to you, this means others can also use it to login to your account. So please think twice before taking action ヾ(•ω•`)o
