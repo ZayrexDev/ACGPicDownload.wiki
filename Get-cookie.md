@@ -1,3 +1,7 @@
+In order to know what pixiv recommends to you, we need to use cookie to login to your account.
+
+## How to get your cookie
+
 1. Open [Pixiv](www.pixiv.net) and login to your account
 ![1](https://user-images.githubusercontent.com/73475219/204723148-40534c63-06b7-44a2-9987-8ee5cef0fd29.png)
 
