@@ -1,13 +1,3 @@
-## GUI
-
-Launch the program without any parameter to open GUI...
-
-```shell
-java -jar ACGPicDownload.jar
-```
-
-Or you can also use `run.cmd` or `run.sh` in the releases to run.
-
 ## Command line
 
 ### Subcommand fetch
