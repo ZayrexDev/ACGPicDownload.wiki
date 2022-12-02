@@ -1,0 +1,31 @@
+## GUI
+
+不使用任何参数启动程序，即可开启GUI...
+
+```shell
+java -jar ACGPicDownload.jar
+```
+
+或者，你也可以直接双击运行下载的release中的`run.cmd`或`run.sh`
+
+### 爬取P站
+
+![image](https://user-images.githubusercontent.com/73475219/205305771-0e4f2ee2-7be8-4e7a-987e-dd04b1078096.png)
+
+目前有以上的爬取功能，它们均需要 `Cookie` 才能使用，关于如何获取它们，请参见[获取Cookie](https://github.com/zxzxy/ACGPicDownload/wiki/%E8%8E%B7%E5%8F%96Cookie)
+
+在获取完成后，将获取到的Cookie粘贴到某一功能的 `Cookie` 文本框即可，程序会自动临时保存你的 `Cookie`, 你也可以选择直接保存到本地，但是会有[一定的安全风险](https://github.com/zxzxy/ACGPicDownload/wiki/%E8%8E%B7%E5%8F%96Cookie#%E6%B3%A8%E6%84%8F)
+
+![image](https://user-images.githubusercontent.com/73475219/205306610-aa4ee2a4-9d15-4299-9e79-1568705614c8.png)
+
+在爬取完成后，你可以选择需要的作品，并将它们 `发送到下载`
+
+![image](https://user-images.githubusercontent.com/73475219/205306931-106e48d4-694f-49e9-9fc5-e2caab2dd975.png)
+
+在 `下载` 页面，你可以将方才的作品下载保存
+
+![image](https://user-images.githubusercontent.com/73475219/205307158-1fa528cd-d05d-4b6a-8999-c6420d15d698.png)
+
+
+
+
