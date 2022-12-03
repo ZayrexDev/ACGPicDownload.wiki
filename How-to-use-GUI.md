@@ -1,4 +1,10 @@
-## GUI
+### Contents
+- [Launching](#Launching)
+- [Fetching pixiv](#Fetching-pixiv)
+- [Fetching API](#Fetching-API)
+- [Custom Background](#Custom-Background)
+
+### Launching
 
 You can launch the GUI without any arguments...
 
@@ -23,6 +29,21 @@ After fetching, you can click `Send to Download` to send them to download page
 In the download page, you can save the artworks
 
 ![image](https://user-images.githubusercontent.com/73475219/205308755-66b8eb2c-fa8a-4b42-b876-5a0d6709dd29.png)
+
+### Fetching API
+
+Enter `Fetch Pictures` page to fetch picture APIs. See [Add custom sources](https://github.com/zxzxy/ACGPicDownload/wiki/Add-custom-sources) to add your own source.
+
+### Custom Background
+
+The program will randomly choose one of the pictures satisty these conditions below:
+- 1.6 < width \ length  < 3.2
+- `*.png` or `*.jpg`
+- In the `bg` folder
+
+If there isn't any pictures, the program will use its default background.
+
+如果没有任何一张满足，那么会使用默认背景
 
 
 
