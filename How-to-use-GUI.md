@@ -16,7 +16,7 @@ java -jar ACGPicDownload.jar
 
 ![image](https://user-images.githubusercontent.com/73475219/205307566-360f5ab4-ceb3-4d43-8efb-fabd28a78975.png)
 
-There're these functions that are available now, they ann require `Cookie` to run. See [Get Cookie](https://github.com/zxzxy/ACGPicDownload/wiki/Get-cookie) to get to know how to get them.
+There're these functions that are available now, they require `Cookie` to run. See [Get Cookie](https://github.com/zxzxy/ACGPicDownload/wiki/Get-cookie) to get to know how to get them.
 
 When you got the cookie, you can paste it into the `Cookie` field, the program will save it temporarily. You can also click the button beside to save the cookie on your computer, but this may put your account under [risk](https://github.com/zxzxy/ACGPicDownload/wiki/Get-cookie#attention)
 
@@ -42,8 +42,6 @@ The program will randomly choose one of the pictures satisty these conditions be
 - In the `bg` folder
 
 If there isn't any pictures, the program will use its default background.
-
-如果没有任何一张满足，那么会使用默认背景
 
 
 
