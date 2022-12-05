@@ -36,13 +36,4 @@ java -jar ACGPicDownload.jar
 
 进入 `抓取图片` 页面，即可开始对图片API的抓取，你可以参见[添加自定义下载源](https://github.com/zxzxy/ACGPicDownload/wiki/%E6%B7%BB%E5%8A%A0%E8%87%AA%E5%AE%9A%E4%B9%89%E4%B8%8B%E8%BD%BD%E6%BA%90)来添加自己的下载源
 
-### 自定义背景
-
-程序会从满足以下条件的图片中选取一张作为背景：
-- 长宽比应在 `1.6 ~ 3.2` 之间
-- `*.png` 或 `*.jpg`
-- 放在 `bg` 文件夹中
-
-如果没有任何一张满足，那么会使用默认背景
-
 
