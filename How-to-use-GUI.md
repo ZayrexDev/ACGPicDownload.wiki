@@ -34,15 +34,6 @@ In the download page, you can save the artworks
 
 Enter `Fetch Pictures` page to fetch picture APIs. See [Add custom sources](https://github.com/zxzxy/ACGPicDownload/wiki/Add-custom-sources) to add your own source.
 
-### Custom Background
-
-The program will randomly choose one of the pictures satisty these conditions below:
-- 1.6 < width \ length  < 3.2
-- `*.png` or `*.jpg`
-- In the `bg` folder
-
-If there isn't any pictures, the program will use its default background.
-
 
 
 
