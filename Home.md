@@ -1,7 +1,9 @@
 Welcome to the ACGPicDownload wiki!
 
-Please see [How to use](https://github.com/zxzxy/ACGPicDownload/wiki/How-to-use) for tutorial~
+[Use GUI](https://github.com/zxzxy/ACGPicDownload/wiki/How-to-use-GUI)
+[Use CLI](https://github.com/zxzxy/ACGPicDownload/wiki/How-to-use-CLI)
 
 --------------------------------------
 
-请参见[如何使用](https://github.com/zxzxy/ACGPicDownload/wiki/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)来获取使用教程~
+[使用GUI](https://github.com/zxzxy/ACGPicDownload/wiki/GUI%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
+[使用CLI](https://github.com/zxzxy/ACGPicDownload/wiki/CLI%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
