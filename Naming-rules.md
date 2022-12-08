@@ -1,6 +1,6 @@
 >The naming rules are similar to the one in [Add custom sources](https://github.com/zxzxy/ACGPicDownload/wiki/Add-custom-sources#namerule). What differs from which is that you don't have to give a extension name.
 
-You can use `{sometext$varname}` to use values from the artwork to name the files and folders.
+You can use `{sometext$varname}` to use values from the artwork (You can trun on `Download full result`and check in the json file) to name the files and folders.
 
 Here's some common values to use
 |   Name   |   Description   |
