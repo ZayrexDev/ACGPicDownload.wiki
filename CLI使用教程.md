@@ -1,4 +1,8 @@
-## 命令行
+## 爬取Pixiv
+
+Pixiv 相关的命令还正在制作中。
+
+## 爬取API
 
 ### 子指令 fetch
 
@@ -22,43 +26,6 @@ java -jar ACGPicDownload.jar fetch [参数]
 |         -t, --times 次数          |   指定抓取的次数(不建议设置，可能会触发api的数量限制)   |
 |             -f,--full             | 同时下载图片的返回json，会保存为与图片同名的json文件下  |
 |     -p,--proxy 代理地址:端口      |                设置下载与抓取使用的代理                 |
-
-### <span id="schedule">子指令 schedule</span>
-
-定时执行指令
-
-#### 用法
-
-- 添加初始指令并进入`schedule`模式
-
-  ```shell
-  >java -jar ACGPicDownload.jar schedule [参数] [要执行的fetch指令]
-  ```
-
-- 仅进入`schedule`模式
-
-  ```shell
-  >java -jar ACGPicDownload.jar schedule
-  Schedule>
-  ```
-
-在`schedule`模式模式下，你可以使用以下指令:
-
-|         指令          |               描述               |
-| :-------------------: | :------------------------------: |
-| add \<参数\> \<指令\> |          添加fetch事件           |
-|    del \<指令id\>     |          删除某一条事件          |
-|         list          |      列出目前所有添加的事件      |
-|         start         | 退出`schedule`模式并开始执行事件 |
-
-参数列表：
-
-|            参数名            |                描述                |
-| :--------------------------: | :--------------------------------: |
-|  --interval,-i \<时间间隔\>  | 指定每次执行的间隔，例如`10s`,`2m` |
-| --max-times, -m \<最大次数\> |         指定执行的最大次数         |
-
-## <span id="tutorial">...说得再具体些？</span>
 
 ### 直接运行
 
@@ -143,34 +110,3 @@ java -jar ACGPicDownload.jar fetch [参数]
          ```
 
        当程序运行完成后，你将会看到在程序目录下新增了5张新下载的图片~
-
-### 定时执行
-
-1. 如果你需要定时执行那么请先按照 `添加参数` 一节的步骤确定要运行的指令
-
-2. 接下来，先进入 `schedule` 子指令
-
-    ```shell
-    >java -jar ACGPicDownload.jar schedule
-    Schedule>
-    ```
-
-3. 假设我们要将上面的指令每10分钟运行一次，总共运行20次，那么我们应该加上 `-i 10m` 与 `-m 20`
-   的参数。那么我们的事件指令应为 `-i 10m -m 20 -s lolicon -o pic --arg num=5`。
-
-4. 最后，在前面添加 `add` 以添加事件，并用 `start` 开始运行。
-
-  ```shell
-  >java -jar ACGPicDownload.jar schedule
-  Schedule>add -i 10m -m 20 -s lolicon -o pic --arg num=5
-  [Schedule] Event added. ID = 0
-  Schedule>start
-  [Schedule|0|114514] Fetching pictures from https://api.lolicon.app/setu/v2?r18=0&num=5 ...
-  [Schedule|0|114514] Got 5 pictures!
-  [Schedule|0|114514] Downloading (文件名1) to (保存目录) from (下载连接1) ...
-  [Schedule|0|114514] Downloading (文件名2) to (保存目录) from (下载连接2) ...
-  [Schedule|0|114514] Downloading (文件名3) to (保存目录) from (下载连接3) ...
-  [Schedule|0|114514] Downloading (文件名4) to (保存目录) from (下载连接4) ...
-  [Schedule|0|114514] Downloading (文件名5) to (保存目录) from (下载连接5) ...
-  [Schedule|0|114514] [Event end]
-  ```
