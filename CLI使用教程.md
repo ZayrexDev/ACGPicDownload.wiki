@@ -25,6 +25,20 @@ java -jar ACGPicDownload.jar fetch [参数]
 |             -f,--full             | 同时下载图片的返回json，会保存为与图片同名的json文件下  |
 |     -p,--proxy 代理地址:端口      |                设置下载与抓取使用的代理                 |
 
+## 再具体些...?
+
+### 直接运行
+你可以直接使用命令行运行 ACGPicDownload.jar ，这会使用默认的 lolicon 源...
+
+```
+>java -jar ACGPicDownload.jar
+
+[Fetch] Fetching pictures from https://api.lolicon.app/setu/v2?r18=0&num=1 ...
+[Fetch] Got 1 pictures!
+[Fetch] Downloading (文件名) to (保存目录) from (下载连接) ...
+```
+
+当运行完成后，你就可以在程序目录下找到下载完成的图片。
 
 ### 添加参数
 
