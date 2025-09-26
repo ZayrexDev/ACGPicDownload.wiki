@@ -4,9 +4,7 @@ Pixiv 相关的命令还正在制作中。
 
 ## 爬取API
 
-### 子指令 fetch
-
-从指定的下载源下载图片。
+要爬取API，需要使用 fetch 指令。
 
 #### 用法:
 
@@ -27,19 +25,6 @@ java -jar ACGPicDownload.jar fetch [参数]
 |             -f,--full             | 同时下载图片的返回json，会保存为与图片同名的json文件下  |
 |     -p,--proxy 代理地址:端口      |                设置下载与抓取使用的代理                 |
 
-### 直接运行
-
-你可以直接使用命令行运行 ACGPicDownload.jar ，这会使用默认的 `lolicon` 源...
-
-```shell
->java -jar ACGPicDownload.jar
-
-[Fetch] Fetching pictures from https://api.lolicon.app/setu/v2?r18=0&num=1 ...
-[Fetch] Got 1 pictures!
-[Fetch] Downloading (文件名) to (保存目录) from (下载连接) ...
-```
-
-当运行完成后，你就可以在程序目录下找到下载完成的图片。
 
 ### 添加参数
 
@@ -55,27 +40,8 @@ java -jar ACGPicDownload.jar fetch [参数]
     [Fetch] dmoe      |  Picture from Dmoe API (dmoe.cc)                            |  https://www.dmoe.cc/random.php
 
     [Fetch] mirlkoi   |  Picture from MirlKoiAPI (api.iw233.cn)                     |  https://iw233.cn/api.php?sort=random&type=json{&num=$num}
-
-    [Fetch] yande     |  Picture from Yande (yande.re)                              |  https://yande.re/post.json?{limit=$limit}{&tag=$tag}{&page=$page}
-
-    [Fetch] konachan  |  Picture from Konachan (konachan.com)                       |  https://konachan.com/post.json?{limit=$limit}{&tag=$tag}{&page=$page}
-
-    [Fetch] btstu     |  Picture from btstu (api.btstu.cn)                          |  https://api.btstu.cn/sjbz/api.php?lx=dongman&format=images
-
-    [Fetch] r10086    |  Picture from r10086 (img.r10086.com)                       |  https://api.r10086.com/img-api.php?type=%E5%8A%A8%E6%BC%AB%E7%BB%BC%E5%90%881
-
-    [Fetch] mtyqx     |  Picture from mtyqx (api.mtyqx.cn)                          |  https://api.mtyqx.cn/tapi/random.php
-
-    [Fetch] eee.dog   |  Picture from eee.dog (www.eee.dog/tech/rand-pic-api.html)  |  https://api.yimian.xyz/img?type=moe{&r18=$r18}
-
-    [Fetch] xiaowai   |  Picture from xiaowai (api.ixiaowai.cn)                     |  https://api.ixiaowai.cn/api/api.php
-
-    [Fetch] vvhan     |  Picture from vvhan (api.vvhan.com)                         |  https://api.vvhan.com/api/acgimg
-
-    [Fetch] tenapi    |  Picture from tenapi (tenapi.cn)                            |  https://tenapi.cn/acg
+    ......
     ```
-
-   ...可以看到，目前默认有12个下载源可用。
 
    > 如果你是第一次运行并且没有配置 `sources.json`
    >，那么在执行一次与下载源有关的操作时，程序将会自动复制默认的 `sources.json` 到程序目录。
