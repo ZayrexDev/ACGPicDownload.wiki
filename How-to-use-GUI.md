@@ -16,19 +16,31 @@ java -jar ACGPicDownload.jar
 
 ![image](https://user-images.githubusercontent.com/73475219/205307566-360f5ab4-ceb3-4d43-8efb-fabd28a78975.png)
 
-There're these functions that are available now, they require `Cookie` to run. See [Get Cookie](https://github.com/zxzxy/ACGPicDownload/wiki/Get-cookie) to get to know how to get them.
+There're these functions that are available now, they require you to login to Pixiv account to run. Click the button on the
+right side of account area to open account manager, where you can add and change Pixiv accounts.
 
-When you got the cookie, you can paste it into the `Cookie` field, the program will save it temporarily. You can also click the button beside to save the cookie on your computer, but this may put your account under [risk](https://github.com/zxzxy/ACGPicDownload/wiki/Get-cookie#attention)
+We currently support 2 ways to login, which are:
+- Login via built-in browser
 
-![image](https://user-images.githubusercontent.com/73475219/205308224-23d17fee-77a6-4cbd-a553-1cd3c4c9ee76.png)
+  By clicking the button on the left, the program will open a built-in browser page, where you should login to your
+  Pixiv account in any methods. After logged in, the browser will close and the program will try to login automatically.
+
+  > If you encountered any issue logging in, please try another way to login.
+  > Login through this method may cause your login sessions elsewhere to be deleted.
+
+- Manully enter cookie
+
+  Enter the cookie and click the button next to it to login. Please see another page in wiki for steps to get cookie.
+
+<img width="1000" height="625" alt="PixPin_2025-09-26_23-19-03" src="https://github.com/user-attachments/assets/73fd4bc1-ff47-4d4e-9923-491d0173eaa1" />
 
 After fetching, you can click `Send to Download` to send them to download page
 
-![image](https://user-images.githubusercontent.com/73475219/205308549-32296a5f-4ed2-4986-9d82-f15b853e8953.png)
+<img width="1000" height="625" alt="PixPin_2025-09-26_23-23-16" src="https://github.com/user-attachments/assets/f07ed522-bbee-4fb2-b5fa-fadc9f277dc7" />
 
 In the download page, you can save the artworks
 
-![image](https://user-images.githubusercontent.com/73475219/205308755-66b8eb2c-fa8a-4b42-b876-5a0d6709dd29.png)
+<img width="1000" height="625" alt="PixPin_2025-09-26_23-23-30" src="https://github.com/user-attachments/assets/1c6abe4e-94fa-4cc3-b283-8cfbcc3cd5e5" />
 
 ### Fetching API
 
