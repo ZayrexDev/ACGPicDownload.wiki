@@ -127,7 +127,7 @@ The `sourceKey` of the JSON above should be `images/data`
 
 Just like the `sourceKey`, the url of each return value should be told.
 
-For example, the `sourceKey` of the following json should be `urls/original`
+For example, the `picUrl` of the following json should be `urls/original`
 
 ```json
 {
