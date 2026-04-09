@@ -2,6 +2,8 @@
 
 Pixiv 相关的命令还正在制作中。
 
+目前可以在[这里](https://deepwiki.com/ZayrexDev/ACGPicDownload/3.2-pixiv-command-and-sub-commands#pixiv-command-sub-commands)查看已经完成功能的用法。
+
 ## 爬取API
 
 要爬取API，需要使用 fetch 指令。
