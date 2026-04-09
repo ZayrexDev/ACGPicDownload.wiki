@@ -2,6 +2,8 @@
 
 We are currently working on this feature.
 
+For now, you can look up the [DeepWiki](https://deepwiki.com/ZayrexDev/ACGPicDownload/3.2-pixiv-command-and-sub-commands#pixiv-command-sub-commands) for detailed usage.
+
 ## Fetching API
 
 To fetch API, you need to use `fetch` command.
